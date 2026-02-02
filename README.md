@@ -2,7 +2,7 @@ CTI Triage CLI
 
 CTI Triage CLI is a command-line tool for SOC analysts to quickly enrich suspicious artifacts (IPs, domains, and file hashes) using multiple Cyber Threat Intelligence (CTI) sources, normalize the results, score risk, and present clean, colorized output for fast alert triage.
 
-Features
+**Features**
 
 🔎 Artifact enrichment
 
@@ -44,11 +44,11 @@ Cache purge controls
 
 🔐 Safe by default
 
-No auto-submission of samples
+**No auto-submission of samples
 
-API keys stored outside the repo
+API keys stored outside the repo**
 
-Example Output
+**Example Output**
 Artifact: ip  8.8.8.8
 Verdict: benign
 Score: 0
@@ -69,21 +69,21 @@ Provider summaries:
   reputation: 529
   last_analysis_date: 2026-02-01 23:55:15 UTC
 
-Installation
-Requirements
+**Installation
+Requirements**
 
 Python 3.10+
 
 Windows, Linux, or macOS
 
-Setup
+**Setup**
 git clone https://github.com/yourusername/cti-tool.git
 cd cti-tool
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
 
-Configuration
+**Configuration**
 
 Create a config file at:
 
@@ -108,7 +108,7 @@ providers:
 
 API keys are never committed to the repository.
 
-Usage
+**Usage**
 Enrich an IP
 python cti_triage.py --ip 8.8.8.8
 
@@ -125,7 +125,7 @@ Purge cache
 python cti_triage.py --purge-cache
 python cti_triage.py --purge-provider virustotal
 
-Supported Providers
+**Supported Providers**
 Provider	Artifact Types	Notes
 RDAP	IP, Domain	Ownership & registration
 VirusTotal	IP, Domain, Hash	Reputation & detections
@@ -134,33 +134,27 @@ Censys	IP	Exposure & services
 IPinfo	IP	Geo (API key required)
 IP-API	IP	Optional, no key
 crt.sh	Domain	Subdomain discovery
-Design Goals
 
+**Design Goals
+**
 SOC L1/L2 friendly
-
 Fast triage, not deep malware reversing
-
 Deterministic, scriptable output
-
 Safe defaults (no submissions, no surprises)
 
-Roadmap (Ideas)
+**Roadmap (Ideas)**
 
 --only / --skip provider flags
-
 JSON schema for SOAR ingestion
-
 Batch input from files
-
 Splunk / Elastic output mode
-
 Confidence scoring explanation
 
-Disclaimer
+**Disclaimer**
 
 This tool does not replace analyst judgment.
 Always validate results with organizational context and additional investigation.
 
-License
+**License**
 
 MIT License.
